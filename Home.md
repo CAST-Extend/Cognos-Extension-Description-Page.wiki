@@ -40,15 +40,6 @@ The following table gives list of CAST AIP configuration where Extension has be
 ## 2.2 Other Technology Compatibility
 No additional information available
 
-## 2.3 Recent Implementation
-
-|Date   | CAST Version |  Extension Version | Key Notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-|   |   |   | Steria - June 2015, ATOS - May 2015 but for quality and not for function points, BNPP Group - Jan 2015, AMEX - Dec 2014, DCU - Nov 2014, IBM - Nov 2014, GKI - Aug 2009   |
-|   | 7.3.0   |   | HSBC deployment, application TIGER   |
-|   | 7.0.x   |   | HSBC (built for HSBC pilot, application Gleam)   |
-| September 2016   | 7.3.x, 8.x   | v1.1   | Current version   |
-
 # 3. Prerequisites and Installation
 
 # 3.1 Prerequisites
